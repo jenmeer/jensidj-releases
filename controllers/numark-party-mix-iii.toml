@@ -7,6 +7,7 @@
 name = "Numark Party Mix III"
 port = "Party Mix"
 jog_ticks_per_rev = 600.0
+revision = 1
 note = "Am Gerät aufgezeichnet. ACAPELLA/INSTRUMENTAL wirken ab E7 (Stems)"
 # Beim Verbinden: MIDI Identity Request. Er beendet das Demo-Lauflicht des
 # Party Mix III (am Gerät getestet). Die Numark-SysEx F0 00 01 3F 5C 48 F7 und die
@@ -384,6 +385,14 @@ action = "fade_fx"
 kind = "note"
 channel = 16
 number = 70
+
+# MODE (SHIFT) + FADE FX: das XY-Effektfeld auf dem Bildschirm zeigen/verbergen.
+[[binding]]
+action = "fx_pad"
+kind = "note"
+channel = 16
+number = 70
+shift = true
 
 [[binding]]
 action = "headphone_volume"
